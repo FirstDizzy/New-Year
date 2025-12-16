@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Письмо Деду Морозу</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Caveat:wght@400;600&family=Roboto:wght@300;400;500&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Гирлянда сверху -->
+  <div class="garland-container">
+    <div class="garland">
+      <span class="light"></span><span class="light"></span><span class="light"></span>
+      <span class="light"></span><span class="light"></span><span class="light"></span>
+      <span class="light"></span><span class="light"></span><span class="light"></span>
+      <span class="light"></span><span class="light"></span><span class="light"></span>
+      <span class="light"></span><span class="light"></span>
+    </div>
+  </div>
+
+  <div class="snow-layer"></div>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Письмо Деду Морозу</h1>
+        <div class="countdown" id="countdown"></div>
+        
+        <p class="hero-subtitle">
+          Волшебное письмо с самыми заветными пожеланиями и просьбами.
+        </p>
+        
+        <button id="showLetterBtn" class="btn-primary">
+          Прочитать письмо
+        </button>
+      </div>
+    </section>
+
+    <!-- Готовое письмо-открытка -->
+    <section class="letter-section" id="letterSection">
+      <div class="letter-container">
+        <div class="letter-preview">
+          <div class="card">
+            <div class="card-header">
+              <span class="card-title">Новогоднее письмо</span>
+              <span class="card-stamp">✉️ Деду Морозу</span>
+            </div>
+            
+            <div class="card-body">
+              <p class="card-to">Дорогой Дедушка Мороз!</p>
+              
+              <div class="card-message">
+                В этом году я очень жду волшебного праздника! Хочу, чтобы все мои бликие были здоровы и счастливы. 
+                Пожалуйста, подари мне заказчика, чтобы у меня было много денег. 
+                Я старался учиться хорошо, и продолжу учиться. Обещаю быть еще лучше!
+                
+                С Наступающим Новым Годом! Жду чуда под ёлкой и на фрилансе!
+              </div>
+              
+              <p class="card-sign">
+                С любовью,<br>
+                <span class="name">Олег</span><br>
+                <span class="age-city">27 годиков, Санкт-Петербург</span>
+              </p>
+              
+              <p class="card-behaved">
+                P.S. Я обещаю и дальше хорошо себя вести! 🎄✨
+              </p>
+            </div>
+            
+            <div class="card-footer">
+              <div class="santa-sign">
+                <span class="santa-label">Подпись Деда Мороза</span>
+                <svg class="santa-sign-svg" viewBox="0 0 200 60">
+                  <path id="santaPath"
+                        d="M10 40 Q 40 10, 70 35 T 130 30 T 190 40"
+                        fill="none"
+                        stroke="#d4af37"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <small>© <span id="year"></span> Волшебная мастерская Деда Мороза</small>
+  </footer>
+
+  <!-- 🔥 ОБЯЗАТЕЛЬНО: Canvas для фейерверков -->
+  <canvas id="fireworkCanvas"></canvas>
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
